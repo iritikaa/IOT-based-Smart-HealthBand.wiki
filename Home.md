@@ -1,5 +1,4 @@
 # Contents
-* [Home](https://github.com/iritikaa/IOT-based-Smart-HealthBand/wiki)
 * [16x2 LCD Module](https://github.com/iritikaa/IOT-based-Smart-HealthBand/wiki/16x2-LCD-Module)
 * [ARDUINO UNO RV3](https://github.com/iritikaa/IOT-based-Smart-HealthBand/wiki/ARDUINO-UNO-RV3)
 * [Breadboard](https://github.com/iritikaa/IOT-based-Smart-HealthBand/wiki/Breadboard)
