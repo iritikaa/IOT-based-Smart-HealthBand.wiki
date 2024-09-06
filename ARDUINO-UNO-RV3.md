@@ -23,5 +23,8 @@ The 14 digital input/output pins can be used as input or output pins by using pi
 ![Arduino Uno to ATmega328 Pin Mapping](https://camo.githubusercontent.com/f4bc4f1ac9ebec04c90566faccaa0bc38a2ade063fa3933fab9052313ea242ae/68747470733a2f2f692e696d6775722e636f6d2f5434795558594a2e706e67)
 # Software
 Arduino IDE (Integrated Development Environment) is required to program the Arduino Uno board.([Download it here](https://arduino.cc/en/Main/Software)).
-# Programming Arduino
-![Programming Arduino](// the setup function runs once when you press reset or power the board void setup() {   // initialize digital pin LED_BUILTIN as an output.   pinMode(LED_BUILTIN, OUTPUT); }  // the loop function runs over and over again forever void loop() {   digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)   delay(1000);                       // wait for a second   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW   delay(1000);                       // wait for a second })
+#Applications
+* Prototyping of Electronics Products and Systems
+* Multiple DIY Projects.
+* Easy to use for beginner level DIYers and makers.
+* Projects requiring Multiple I/O interfaces and communications. 
