@@ -1,7 +1,8 @@
 # ![ThingSpeak](https://camo.githubusercontent.com/123fb1aa581c2e7dffd39f8f864f988dbaf3b34ab4ab985e5cc632d7b8cd912a/68747470733a2f2f692e696d6775722e636f6d2f7a6e336d5055412e706e67)
 ThingSpeak provides very good tool for IoT based projects. By using ThingSpeak site, we can monitor our data and control our system over the Internet, using the Channels and web pages provided by ThingSpeak. So first you need to sign up for ThingSpeak.
 
-1.Visit https://thingspeak.com/ and create an account.
+1. Visit https://thingspeak.com/ and create an account.
+
 ![ThingSpeak](https://camo.githubusercontent.com/893bc0fc8cb60b058d7f621e428884ae7dde6223a1ece62d48f7fbf7864f6bc2/68747470733a2f2f692e696d6775722e636f6d2f4c6952507930632e706e673f31)
 
 2. Create a new channel and set up what you want.
