@@ -1,5 +1,6 @@
 # Overview
 Arduino Uno is a microcontroller board based on 8-bit ATmega328P microcontroller. Along with ATmega328P, it consists other components such as crystal oscillator, serial communication, voltage regulator, etc. to support the microcontroller. Arduino Uno has 14 digital input/output pins (out of which 6 can be used as PWM outputs), 6 analog input pins, a USB connection, A Power barrel jack, an ICSP header and a reset button.
+![Arduino Uno RV3 Pin Diagram](https://camo.githubusercontent.com/73222dfce9c5cf698be4f93cc8835b6268fc73d55a3df46f52ab9ad0b6720ca1/68747470733a2f2f692e696d6775722e636f6d2f7a79424733314c2e706e67)
 
 # How to use Arduino Board
 The 14 digital input/output pins can be used as input or output pins by using pinMode(), digitalRead() and digitalWrite() functions in arduino programming. Each pin operate at 5V and can provide or receive a maximum of 40mA current, and has an internal pull-up resistor of 20-50 KOhms which are disconnected by default. Out of these 14 pins, some pins have specific functions as listed below:
