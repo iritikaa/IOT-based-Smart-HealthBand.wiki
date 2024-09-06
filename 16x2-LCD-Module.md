@@ -2,24 +2,6 @@
 ![16x2 LCD Module](https://camo.githubusercontent.com/e1b4316dfe9bc478568ea7fb6d09c2324bdeef92555177034605746fb85e6c7b/68747470733a2f2f692e696d6775722e636f6d2f436632434952462e6a7067)
 # 16x2 LCD Module Pinout
 ![16x2 LCD Module Pinout](https://camo.githubusercontent.com/7a39714e70bcabd627eaddb67f9bf30d820dada216bef05a8da64ee1058b2f98/68747470733a2f2f692e696d6775722e636f6d2f4d3441475871792e706e67)
-# Pin Configuration
-Pin No. | Pin Name        | Description
-1       | Vss (Ground)    | Ground pin connected to system ground
-2       | Vdd (+5 Volt)   | Powers the LCD with +5V (4.7V – 5.3V)
-3       | VE (Contrast V) | Decides the contrast level of display. Grounded to get maximum contrast.
-4       | Register Select | Connected to Microcontroller to shit between command/data register
-5       | Read/Write      | Used to read or write data. Normally grounded to write data to LCD
-6       | Enable          | Connected to Microcontroller Pin and toggled between 1 and 0 for data acknowledgement
-7       | Data Pin 0      | Data pins 0 to 7 forms a 8-bit data line. They can be connected to Microcontroller to send 8-bit data. These LCD’s can also operate on 4-bit mode in such case Data pin 4,5,6 and 7 will be left free.
-8       | Data Pin 1      | ~~
-9       | Data Pin 2      | ~~
-10      | Data Pin 3      | ~~
-11      | Data Pin 4      | ~~
-12      | Data Pin 5      | ~~
-13      | Data Pin 6      | ~~
-14      | Data Pin 7      | ~~
-15      | LED Positive    | Backlight LED pin positive terminal
-16      | LED Negative    | Backlight LED pin negative terminal
 
 #  Features
 * Operating Voltage is 4.7V to 5.3V
