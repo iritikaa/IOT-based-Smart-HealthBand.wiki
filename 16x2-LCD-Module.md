@@ -1,9 +1,8 @@
+# 16x2 LCD Module
 ![16x2 LCD Module](https://camo.githubusercontent.com/e1b4316dfe9bc478568ea7fb6d09c2324bdeef92555177034605746fb85e6c7b/68747470733a2f2f692e696d6775722e636f6d2f436632434952462e6a7067)
-16x2 LCD Module
+# 16x2 LCD Module Pinout
 ![16x2 LCD Module Pinout](https://camo.githubusercontent.com/7a39714e70bcabd627eaddb67f9bf30d820dada216bef05a8da64ee1058b2f98/68747470733a2f2f692e696d6775722e636f6d2f4d3441475871792e706e67)
 16x2 LCD Module Pinout
-
-
 
 #  Features
 * Operating Voltage is 4.7V to 5.3V
