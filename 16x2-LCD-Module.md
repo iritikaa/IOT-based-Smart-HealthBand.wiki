@@ -1,1 +1,1 @@
-[https://github.com/iritikaa/IOT-based-Smart-HealthBand/wiki/_new](https://github.com/MohanadSinan/IoT-Based-Healthcare-System/wiki/16x2-LCD-Module)
+[https://github.com/MohanadSinan/IoT-Based-Healthcare-System/wiki/16x2-LCD-Module](https://github.com/iritikaa/IOT-based-Smart-HealthBand/wiki/_new)
